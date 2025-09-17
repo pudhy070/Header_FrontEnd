@@ -1,69 +1,202 @@
-# React + TypeScript + Vite
+# FrontEnd_Project
+**製作者:** Sia  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ご使用の際は、以下のプロジェクト説明と利用規約を必ずお読みください。  
+`src` ディレクトリ内のファイルは自由にご利用いただけますが、過去のプロジェクトであるため動作保証はできません。
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📖 プロジェクト説明
+FrontEnd での使用を想定した小規模モジュールプロジェクトです。  
 
-## Expanding the ESLint configuration
+- **制作時の IDE**: WebStorm  
+- **使用言語**: TypeScript  
+- **互換性**: 他の環境やフレームワークとの互換性は保証できません。  
+- **実行エラー時**: `package.json` や `tsconfig.json` を確認してください。  
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 導入方法
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/ユーザー名/FrontEnd_Project
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚠️ 注意事項
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+ダウンロード商品の特性上、交換・返金・返品には対応しておりません。
+
+本データを利用したことにより発生した損害・トラブルについては一切責任を負いません。
+
+当プロジェクト以外で FrontEnd_Project の配布は行っていません。
+
+他の場所で配布されているコンテンツにはマルウェアが含まれる可能性がありますので、ダウンロードしないでください。
+
+ご利用は自己責任でお願いいたします。
+
+---
+
+## 📝 ライセンス
+このプロジェクトには明確なライセンスは設定されていませんが、
+利用にあたっては上記の注意事項に同意したものとみなします。
+
+このプロジェクトには明確なライセンスは設定されていませんが、
+利用にあたっては上記の注意事項に同意したものとみなします。
+
+---
+---
+---
+
+# 🇬🇧 English
+**Author**: Sia
+
+Please read the project description and terms of use before using.
+You are free to use the files inside src, but as this is a past project, no guarantee is provided.
+
+---
+
+## 📖 Project Description
+
+This is a small module project designed for FrontEnd use.
+
+IDE Used: WebStorm
+
+Language: TypeScript
+
+Compatibility: Compatibility with other environments or frameworks is not guaranteed.
+
+If Not Running: Please check package.json and tsconfig.json.
+
+---
+
+## 🚀 Installation
+```bash
+git clone https://github.com/YourUsername/FrontEnd_Project
 ```
+
+---
+
+## ⚠️ Notes
+
+Due to the nature of downloadable products, exchanges, refunds, and returns are not supported.
+
+We are not responsible for any damages or issues caused by the use of this data.
+
+FrontEnd_Project is not distributed anywhere except this project.
+
+Content distributed elsewhere may contain malware, so do not download it.
+
+Use is entirely at your own risk.
+
+---
+
+## 📝 License
+
+No explicit license is set for this project,
+but by using it, you are deemed to agree to the above terms.
+
+---
+---
+---
+
+# 🇷🇺 Русский
+**Автор**: Sia
+
+Пожалуйста, прочитайте описание проекта и условия использования перед применением.
+Вы можете свободно использовать файлы из src, но так как это старый проект, гарантий не предоставляется.
+
+---
+
+## 📖 Описание проекта
+
+Это небольшой модульный проект, предназначенный для FrontEnd.
+
+Используемая IDE: WebStorm
+
+Язык: TypeScript
+
+Совместимость: Совместимость с другими средами или фреймворками не гарантируется.
+
+Если проект не запускается: Проверьте package.json и tsconfig.json.
+
+---
+
+## 🚀 Установка
+``` bash
+git clone https://github.com/YourUsername/FrontEnd_Project
+```
+
+---
+
+## ⚠️ Внимание
+
+Из-за характера загружаемых продуктов, обмен, возврат и возврат денег не поддерживаются.
+
+Мы не несем ответственности за любые убытки или проблемы, вызванные использованием этих данных.
+
+FrontEnd_Project не распространяется нигде, кроме этого проекта.
+
+Сторонние дистрибутивы могут содержать вредоносное ПО, не загружайте их.
+
+Использование осуществляется на ваш страх и риск.
+
+---
+
+## 📝 Лицензия
+
+Для этого проекта не установлена явная лицензия,
+но, используя его, вы соглашаетесь с указанными выше условиями.
+
+---
+---
+---
+
+# 🇰🇷 한국어
+제작자: Sia
+
+사용 전 프로젝트 설명과 이용 규약을 반드시 읽어주세요.
+src 폴더의 파일은 자유롭게 사용 가능하지만, 과거 프로젝트이므로 보증은 하지 않습니다.
+
+---
+
+## 📖 프로젝트 설명
+
+FrontEnd에서의 사용을 상정한 소규모 모듈 프로젝트입니다.
+
+사용 IDE: WebStorm
+
+사용 언어: TypeScript
+
+호환성: 다른 환경이나 프레임워크와의 호환성은 보장되지 않습니다.
+
+실행되지 않을 경우: package.json 및 tsconfig.json 파일을 확인하세요.
+
+---
+
+## 🚀 설치 방법
+``` bash
+git clone https://github.com/YourUsername/FrontEnd_Project
+```
+
+---
+
+## ⚠️ 주의사항
+
+디지털 상품 특성상 교환, 환불, 반품은 불가능합니다.
+
+본 데이터를 사용하여 발생한 모든 손해나 문제에 대해 제작자는 책임을 지지 않습니다.
+
+FrontEnd_Project는 본 프로젝트 외부에서 배포하지 않습니다.
+
+다른 곳에서 배포되는 콘텐츠에는 악성코드가 포함될 가능성이 있으니 다운로드하지 마세요.
+
+사용은 전적으로 본인의 책임 하에 진행해 주시기 바랍니다.
+
+---
+
+## 📝 라이선스
+
+이 프로젝트에는 명확한 라이선스가 설정되어 있지 않으며,
+사용 시 위의 주의사항에 동의한 것으로 간주됩니다.
