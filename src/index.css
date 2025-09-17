@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss";
+
+.container {
+    display: flex;
+}
+
+/* 빌드 후 최종 css */
+.container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
